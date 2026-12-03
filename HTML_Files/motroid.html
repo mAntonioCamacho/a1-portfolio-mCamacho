@@ -36,10 +36,10 @@
         </div>
         <div class="col-sm-6">
           <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: 6.5%;">
-            This was a 5-7 week solo game project that utilized Unity's Visual Scripting and Nav Mesh tools. In this project
-            I used game assets from the Unity Store, various 3D modeling websites, and various audio websites. The mechanics of the 
-            player and the enemies were all scripted by me of which are: player mechanics, enemy state behaviors,
-            enemy animation transitions, audio scripting and more. 
+            This was a 5-7 week solo game project that utilized Unity's Visual Scripting and NavMesh tools. In this project
+            I used game assets from the Unity Store, various 3D modeling websites, and many audio websites. The mechanics of the 
+            player and the enemies were all scripted by me, which include player mechanics, enemy state behaviors,
+            enemy animation transitions, audio scripting, and more. 
             <br><br>
              
           </p>
@@ -93,27 +93,31 @@
             alt="A close up image of the large quadrupedal basking in darkness">
           <h2 style="color: rgb(253, 255, 181); font-size: 150%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%;">Story Time:</h2>
           <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: .5%;">
-             This was my first solo project, before this I had only created 2 games and both were with teams via VGDC at UCI. This project
-             was a disaster. I wanted to create a Doom (2016)/Doom: Eternal(2020) x Metroid Prime(2002) x Aliens(1986 film) vertical slice
-             that utilized the horror, platforming, & metroid-vania genre tropes. Things quickly collapsed when I implemented the level design to 
-             suit the dash ability to sastify that metroid-vania trope: get ability and now new areas are explorable. The gameplay would have had the 
-             player traverse the level while being chased by a never ending horde of quadrupedal creatures. The player would have to flee and eventually 
-             reach the ability to then dash in the air to reach overhanging platforms. This is where it collapsed. Since the player now stood upon 
-             overhanging platforms, the creatures had no way to reach the player. This was due to the utilization of Unity's NavMesh component, which bakes
-             the ground levels, giving game objects that have the NavMeshAgent components the ability to move around. Because the ground was baked, and the
-             overhanging platforms weren't connected to the ground, the level wouldn't connect those ground layers. This caused the enemies to clump up together trying
-             desparately to reach the player as if they were the last twinkie on a store shelf, or the last junior level job posting at a job fair.
-             <br><br>
-             So, with that image in mind - the player could just stand upon the overhang and look upon the enemies just circling around. That isn't scary, it
-             gives the player a break from running which wasn't meant to happen. I did research and headed back to the 'design board (my brain)' and came up with the solution to
-             have the enemies walk upon the walls and ceilings. I had to re-bake everything and in the end, it didn't work. I was stumped, and with deadlines
-             approaching I needed to figure something out. So, I continued working on different aspects of the game and put aside the problem. I went out a lot to get 
-             help with some lighting issues from my Professor, I also admired the architecture of the surrounding area: classrooms and lecture halls. Both were important because
-             that led me to design the boss around lighting. 
-             <br><br>
-             With more time passing I needed to make a decision. I had the idea for the boss, but the level was falling flat. I needed an ability other than dash, and I needed 
-             new level. Somehow, my mind went to a jetpack - just hovering over enemies and blasting them with a big gun seemed like fun, so I scrapped the level I had and 
-             ditched the dash ability. Luckily for me all I had to do was change the vector for the ability. Direction, always up :). 
+             This was my first solo project; before this I had only created 2 games and both were with teams via VGDC at UCI. 
+             This project was a disaster. I wanted to create a Doom (2016)/Doom: Eternal (2020) x Metroid Prime (2002) x Aliens 
+             (1986 film) vertical slice that utilized the horror, platforming, & Metroidvania genre tropes. Things quickly collapsed 
+             when I implemented the level design to suit the dash ability. I tried to capture the classic Metroidvania progression loop, 
+             where acquiring a new ability allows players to traverse previously inaccessible areas. The gameplay would have had the player 
+             traverse the level while being chased by a never-ending horde of quadrupedal creatures. The game progression would have had the 
+             player flee and eventually reach the location that contained the ability. From there, the player would use said ability to reach 
+             overhanging platforms that led to the final boss room. This is where it collapsed. Due to this new ability, players would be able 
+             to reach an overhanging platform and stop there. The chasing creatures had no way to reach the player. They were unable to reach 
+             the player due to the utilization of Unity's NavMesh component, which bakes the ground levels, giving game objects that have the 
+             NavMeshAgent components the ability to move around. Because the ground was baked, and the overhanging platforms weren't connected 
+             to the ground, the level wouldn't connect those ground layers. This caused the enemies to clump up, trying desperately to reach 
+             the player as if they were the last Twinkie on a store shelf or the last junior-level job posting at a job fair.
+            <br><br>
+            So, with that image in mind, the player could just stand upon the overhang and look down upon the enemies clumping below. That isn't 
+            scary; it gives the player a break from running, which wasn't meant to happen. I did research and headed back to the design board and 
+            came up with the solution to have the enemies walk upon the walls and ceilings. I had to rebake everything, but that didn't work. I 
+            was stumped, and with deadlines approaching I needed to figure something out. I continued working on different aspects of the game and 
+            put aside the problem. I went out a lot to receive help with some lighting issues from my professor. I also admired the architecture 
+            of the surrounding area: classrooms and lecture halls. Both were important because they sparked inspiration for the boss design.
+            <br><br>
+            With more time passing, I needed to make a decision. I had the idea for the boss, but the level was falling flat. I needed an ability 
+            other than dash, and I needed a new level. Somehow, my mind went to a jetpack—just hovering over enemies and blasting them with a big gun 
+            seemed like fun, so I scrapped the level I had and ditched the dash ability. Luckily for me, all I had to do was change the vector for the 
+            ability. Direction: always up :).
           </p>
         </div>
       </div>
