@@ -41,18 +41,80 @@
             player and the enemies were all scripted by me of which are: player mechanics, enemy state behaviors,
             enemy animation transitions, audio scripting and more. 
             <br><br>
-            There is 1 unique enemy model that was used twice; one for 
-            basic enemies, and the other as the boss. The player has 4 mechanics(shoot, move, jump, jetpack), the basic enemy has 
-            2 states(move and attack) while the boss has 4 states (move, attack, idle, dead). I used multiple audio tracks to create 3 different tracks
-            that play in different gameplay states. 
+             
           </p>
+          <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: 6.5%;">
+            The player has 4 mechanics:
+          </p>
+          <ul style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 10%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; margin-top: 1.5%;">
+            <li>shoot</li>
+            <li>move</li>
+            <li>jump</li>
+            <li>jetpack</li>
+          </ul>
+
+          <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: 6.5%;">
+            There are 2 types of enemies that used the same asset. The basic enemy and then the boss enemy. The boss enemy was built upon to have more states than the basic enemy. Then these states were tied
+            to the animator in Unity.
+          </p>
+          <ol style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 10%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; margin-top: 1.5%;">
+            <li>Basic Enemy States</li>
+              <ul>
+                <li>Move</li>
+                <li>Attack</li>
+              </ul>
+            <li>Boss Enemy States</li>
+              <ul>
+                <li>Move</li>
+                <li>Attack</li>
+                <li>Idle</li>
+                <li>Dead</li>
+              </ul>
+          </ol>
+
+          <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: 6.5%;">
+            I used multiple audio tracks to create 3 different tracks that play in different gameplay stages. The audio was pre-made, however some of the tracks were tweaked within Unity's 
+            audio component to either slow or quicken the sounds. With these modified tracks, I combined them to enhance the mood of the game. 
+          </p>
+          <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: 6.5%;">
+            The most prominent examples in the level would be:
+          </p>
+          <ol style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 10%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; margin-top: 1.5%;">
+            <li>Starting Stage: where the player begins</li>
+            <li>Chasing Stage: where the player presses the red button</li>
+            <li>After Chase: this happens regardless of the player - I doubt people would want to listen to the thrilling music forever</li>
+          </ol>
         </div>
       </div>
       <div class="row">
         <div class="col-sm-12">
-            <img src="../Images/boss-pose.png"
-              style="margin-bottom: 10%; width: 100%;" 
-              alt="A close up image of the large quadrupedal basking in darkness">
+          <img src="../Images/boss-pose.png"
+            style="margin-bottom: 5%; width: 100%;" 
+            alt="A close up image of the large quadrupedal basking in darkness">
+          <h2 style="color: rgb(253, 255, 181); font-size: 150%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%;">Story Time:</h2>
+          <p style="color: rgb(253, 255, 181); font-size: 120%; font-family: Georgia, 'Times New Roman', Times, serif; padding-left: 5%; padding-right: 5%; padding-top: 1.5%; padding-bottom: 1.5%; border: 5px solid rgba(253, 255, 181, 0.422); margin-top: .5%;">
+             This was my first solo project, before this I had only created 2 games and both were with teams via VGDC at UCI. This project
+             was a disaster. I wanted to create a Doom (2016)/Doom: Eternal(2020) x Metroid Prime(2002) x Aliens(1986 film) vertical slice
+             that utilized the horror, platforming, & metroid-vania genre tropes. Things quickly collapsed when I implemented the level design to 
+             suit the dash ability to sastify that metroid-vania trope: get ability and now new areas are explorable. The gameplay would have had the 
+             player traverse the level while being chased by a never ending horde of quadrupedal creatures. The player would have to flee and eventually 
+             reach the ability to then dash in the air to reach overhanging platforms. This is where it collapsed. Since the player now stood upon 
+             overhanging platforms, the creatures had no way to reach the player. This was due to the utilization of Unity's NavMesh component, which bakes
+             the ground levels, giving game objects that have the NavMeshAgent components the ability to move around. Because the ground was baked, and the
+             overhanging platforms weren't connected to the ground, the level wouldn't connect those ground layers. This caused the enemies to clump up together trying
+             desparately to reach the player as if they were the last twinkie on a store shelf, or the last junior level job posting at a job fair.
+             <br><br>
+             So, with that image in mind - the player could just stand upon the overhang and look upon the enemies just circling around. That isn't scary, it
+             gives the player a break from running which wasn't meant to happen. I did research and headed back to the 'design board (my brain)' and came up with the solution to
+             have the enemies walk upon the walls and ceilings. I had to re-bake everything and in the end, it didn't work. I was stumped, and with deadlines
+             approaching I needed to figure something out. So, I continued working on different aspects of the game and put aside the problem. I went out a lot to get 
+             help with some lighting issues from my Professor, I also admired the architecture of the surrounding area: classrooms and lecture halls. Both were important because
+             that led me to design the boss around lighting. 
+             <br><br>
+             With more time passing I needed to make a decision. I had the idea for the boss, but the level was falling flat. I needed an ability other than dash, and I needed 
+             new level. Somehow, my mind went to a jetpack - just hovering over enemies and blasting them with a big gun seemed like fun, so I scrapped the level I had and 
+             ditched the dash ability. Luckily for me all I had to do was change the vector for the ability. Direction, always up :). 
+          </p>
         </div>
       </div>
     </div>
